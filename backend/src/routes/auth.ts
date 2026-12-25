@@ -41,7 +41,7 @@ router.post('/login', async (req: Request, res: Response): Promise<void> => {
   const token = jwt.sign(
     { adminId: admin.id },
     process.env.JWT_SECRET as string,
-    { expiresIn: process.env.JWT_EXPIRES_IN ?? '7d' }
+    { expiresIn: (process.env.JWT_EXPIRES_IN ?? '7d') as string }
   );
 
   res.json({ token, admin: { id: admin.id, email: admin.email } });
