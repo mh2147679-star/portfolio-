@@ -1,6 +1,6 @@
 import { Router, Request, Response } from 'express';
 import bcrypt from 'bcryptjs';
-import jwt from 'jsonwebtoken';
+import jwt, { SignOptions } from 'jsonwebtoken';
 import { z } from 'zod';
 import { prisma } from '../lib/prisma';
 import { requireAuth, AuthRequest } from '../middleware/auth';
@@ -38,10 +38,14 @@ router.post('/login', async (req: Request, res: Response): Promise<void> => {
     return;
   }
 
+  const signOptions: SignOptions = {
+    expiresIn: (process.env.JWT_EXPIRES_IN ?? '7d') as SignOptions['expiresIn'],
+  };
+
   const token = jwt.sign(
     { adminId: admin.id },
     process.env.JWT_SECRET as string,
-    { expiresIn: (process.env.JWT_EXPIRES_IN ?? '7d') as string }
+    signOptions
   );
 
   res.json({ token, admin: { id: admin.id, email: admin.email } });
