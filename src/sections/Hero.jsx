@@ -62,11 +62,11 @@ export default function Hero() {
       <div className="glow-blob w-[600px] h-[600px] bg-brand-purple top-[-100px] left-[-200px]" />
       <div className="glow-blob w-[400px] h-[400px] bg-brand-indigo bottom-[0px] right-[-100px]" style={{ animationDelay: '8s' }} />
 
-      <div className="relative z-10 max-w-7xl mx-auto w-full">
-        <div className="flex flex-col lg:flex-row items-center gap-16">
+      <div className="relative z-10 max-w-6xl mx-auto w-full px-4">
+        <div className="flex flex-col lg:flex-row items-center gap-10">
 
           {/* ── LEFT: Text ── */}
-          <div className="flex-1 text-left">
+          <div className="flex-1 text-left max-w-xl">
             {/* Badge */}
             <div className="animate-fade-in-up inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-purple/10 border border-brand-purple/20 text-brand-purple text-xs font-bold uppercase tracking-widest mb-8">
               <span className="w-2 h-2 rounded-full bg-brand-purple animate-pulse" />
@@ -144,11 +144,11 @@ export default function Hero() {
           </div>
 
           {/* ── RIGHT: Image ── */}
-          <div className="animate-fade-in-up delay-200 flex-1 flex justify-center relative">
+          <div className="animate-fade-in-up delay-200 flex-shrink-0 flex justify-center relative">
             {/* Rotating ring */}
-            <div className="absolute inset-0 m-auto w-72 h-72 md:w-[420px] md:h-[420px] rounded-full border border-dashed border-brand-purple/20 animate-spin" style={{ animationDuration: '30s' }} />
+            <div className="absolute inset-0 m-auto w-64 h-64 md:w-80 md:h-80 rounded-full border border-dashed border-brand-purple/20 animate-spin" style={{ animationDuration: '30s' }} />
 
-            <div className="relative w-64 h-64 md:w-96 md:h-96">
+            <div className="relative w-56 h-56 md:w-72 md:h-72">
               {/* Glow */}
               <div className="absolute inset-0 bg-brand-purple/20 blur-[80px] rounded-full scale-110" />
 
