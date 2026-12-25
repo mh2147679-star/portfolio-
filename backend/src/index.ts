@@ -19,6 +19,7 @@ app.use(cors({
       'http://localhost:5173',
       'http://localhost:5174',
       'http://localhost:5175',
+      'https://portfolio-omega-brown-58.vercel.app',
     ].filter(Boolean) as string[];
 
     if (!origin || allowed.includes(origin) || process.env.NODE_ENV === 'production') {
