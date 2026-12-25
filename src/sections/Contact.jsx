@@ -89,10 +89,10 @@ export default function Contact() {
             <span className="w-2 h-2 rounded-full bg-brand-purple" />
             Get In Touch
           </div>
-          <h2 className="text-4xl md:text-6xl font-black tracking-tighter">
+          <h2 className="text-3xl md:text-4xl font-black tracking-tight">
             Let's <span className="gradient-text">Work Together</span>
           </h2>
-          <p className="text-stone-400 mt-4 max-w-xl text-lg">
+          <p className="text-stone-400 mt-4 max-w-xl text-sm">
             Have a project in mind or just want to say hi? My inbox is always open.
           </p>
         </div>

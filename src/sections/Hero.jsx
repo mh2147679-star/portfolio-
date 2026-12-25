@@ -74,18 +74,18 @@ export default function Hero() {
             </div>
 
             {/* Headline */}
-            <h1 className="animate-fade-in-up delay-100 text-5xl md:text-7xl xl:text-8xl font-black leading-[0.9] tracking-tighter mb-4">
+            <h1 className="animate-fade-in-up delay-100 text-4xl md:text-5xl xl:text-6xl font-black leading-tight tracking-tight mb-4">
               Hi, I'm{' '}
               <span className="gradient-text">Mohammed</span>
             </h1>
 
             {/* Typewriter role */}
-            <h2 className="animate-fade-in-up delay-200 text-2xl md:text-3xl font-bold text-stone-300 mb-6 h-10">
+            <h2 className="animate-fade-in-up delay-200 text-xl md:text-2xl font-bold text-stone-300 mb-6 h-8">
               <span className="typewriter">{displayed}</span>
             </h2>
 
             {/* Bio */}
-            <p className="animate-fade-in-up delay-300 text-stone-400 text-lg max-w-lg mb-10 leading-relaxed">
+            <p className="animate-fade-in-up delay-300 text-stone-400 text-base max-w-lg mb-10 leading-relaxed">
               I craft high-performance web experiences with{' '}
               <span className="text-white font-semibold">React</span> and{' '}
               <span className="text-white font-semibold">modern tooling</span>. 
@@ -116,7 +116,7 @@ export default function Hero() {
                 { value: '100%', label: 'Dedication' },
               ].map((stat) => (
                 <div key={stat.label} className="group">
-                  <p className="text-3xl font-black text-white group-hover:text-brand-purple transition-colors duration-300">
+                  <p className="text-2xl font-black text-white group-hover:text-brand-purple transition-colors duration-300">
                     {stat.value}
                   </p>
                   <p className="text-[10px] uppercase tracking-[0.2em] text-stone-500 font-bold mt-1">

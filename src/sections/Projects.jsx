@@ -38,7 +38,7 @@ export default function Projects() {
               <span className="w-2 h-2 rounded-full bg-brand-purple" />
               Selected Work
             </div>
-            <h2 className="text-4xl md:text-6xl font-black tracking-tighter">
+            <h2 className="text-3xl md:text-4xl font-black tracking-tight">
               Featured <span className="gradient-text">Projects</span>
             </h2>
           </div>
@@ -98,7 +98,7 @@ export default function Projects() {
                 <span className="text-[10px] font-bold tracking-[0.3em] uppercase text-brand-purple mb-2 block">
                   {project.category}
                 </span>
-                <h3 className="text-2xl md:text-3xl font-black uppercase tracking-tight mb-3">
+                <h3 className="text-lg md:text-xl font-black uppercase tracking-tight mb-3">
                   {project.title}
                 </h3>
                 <p className="text-sm text-stone-300 max-w-sm opacity-0 group-hover:opacity-100 translate-y-3 group-hover:translate-y-0 transition-all duration-500 delay-75 mb-5">

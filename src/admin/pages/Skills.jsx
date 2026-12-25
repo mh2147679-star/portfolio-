@@ -60,8 +60,8 @@ export default function Skills() {
       {/* Header */}
       <div className="flex items-center justify-between mb-6">
         <div>
-          <h1 className="text-3xl font-black text-white">Skills</h1>
-          <p className="text-stone-500 text-sm mt-1">{skills.length} skills in your stack</p>
+          <h1 className="text-2xl font-black text-white">Skills</h1>
+          <p className="text-stone-500 text-xs mt-1">{skills.length} skills in your stack</p>
         </div>
         <button
           onClick={openAdd}

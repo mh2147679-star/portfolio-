@@ -82,10 +82,10 @@ export default function Dashboard() {
     <div className="max-w-6xl mx-auto space-y-8">
       {/* Header */}
       <div>
-        <h1 className="text-3xl font-black text-white">
+        <h1 className="text-2xl font-black text-white">
           Welcome back, <span className="gradient-text">{admin?.email?.split('@')[0]}</span> 👋
         </h1>
-        <p className="text-stone-500 mt-1 text-sm">Here's what's happening with your portfolio.</p>
+        <p className="text-stone-500 mt-1 text-xs">Here's what's happening with your portfolio.</p>
       </div>
 
       {/* Stat cards */}

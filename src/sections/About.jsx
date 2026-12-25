@@ -39,10 +39,10 @@ export default function About() {
             <span className="w-2 h-2 rounded-full bg-brand-purple" />
             Technical Skills
           </div>
-          <h2 className="text-4xl md:text-6xl font-black tracking-tighter">
+          <h2 className="text-3xl md:text-4xl font-black tracking-tight">
             My <span className="gradient-text">Stack</span>
           </h2>
-          <p className="text-stone-400 mt-4 max-w-xl text-lg">
+          <p className="text-stone-400 mt-4 max-w-xl text-sm">
             Technologies I use to build fast, modern, and scalable products — from pixel-perfect UIs to robust server-side logic.
           </p>
         </div>
@@ -97,8 +97,8 @@ export default function About() {
         {/* About me strip */}
         <div id="about" className="scroll-mt-24 mt-20 p-8 md:p-12 rounded-3xl bg-white/[0.03] border border-white/5 flex flex-col md:flex-row gap-8 items-start">
           <div className="flex-1">
-            <h3 className="text-2xl md:text-3xl font-black mb-4">About Me</h3>
-            <p className="text-stone-400 leading-relaxed max-w-2xl">
+            <h3 className="text-xl md:text-2xl font-black mb-4">About Me</h3>
+            <p className="text-stone-400 leading-relaxed max-w-2xl text-sm">
               I'm a self-driven software developer passionate about building products that live at the intersection of
               <span className="text-white font-semibold"> design and engineering</span>. I started with HTML/CSS and
               worked my way up to full-stack React applications. Currently expanding into backend development with
