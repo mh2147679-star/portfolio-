@@ -1,0 +1,67 @@
+// Prisma Schema — Portfolio Backend
+// Database: Neon (PostgreSQL serverless)
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+// ── Contact messages from the portfolio form ──
+model Message {
+  id        String   @id @default(cuid())
+  name      String
+  email     String
+  subject   String
+  message   String
+  read      Boolean  @default(false)
+  repliedAt DateTime?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("messages")
+}
+
+// ── Projects shown on the portfolio ──
+model Project {
+  id          String   @id @default(cuid())
+  title       String
+  category    String
+  description String
+  tags        String[] // array of tag strings
+  image       String?
+  liveLink    String?
+  githubLink  String?
+  featured    Boolean  @default(false)
+  order       Int      @default(0)  // controls display order
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@map("projects")
+}
+
+// ── Skills shown in the About/Skills section ──
+model Skill {
+  id       String @id @default(cuid())
+  name     String
+  icon     String
+  level    Int    // 0-100
+  category String // Frontend | Backend | Tools
+  order    Int    @default(0)
+
+  @@map("skills")
+}
+
+// ── Admin user (you) ──
+model Admin {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  createdAt    DateTime @default(now())
+
+  @@map("admins")
+}
