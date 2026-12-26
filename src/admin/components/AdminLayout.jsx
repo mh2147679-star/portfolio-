@@ -127,7 +127,7 @@ export default function AdminLayout({ children }) {
         <header className="sticky top-0 z-20 h-16 bg-[#080810]/80 backdrop-blur-xl border-b border-white/5 flex items-center justify-between px-6">
           <button
             onClick={() => setSidebarOpen(true)}
-            className="lg:hidden text-stone-400 hover:text-white transition-colors"
+            className="lg:hidden text-stone-400 hover:text-white transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center"
           >
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="w-6 h-6">
               <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>

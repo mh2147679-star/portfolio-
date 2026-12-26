@@ -80,7 +80,7 @@ export default function Hero() {
             </h1>
 
             {/* Typewriter role */}
-            <h2 className="animate-fade-in-up delay-200 text-xl md:text-2xl font-bold text-stone-300 mb-6 h-8">
+            <h2 className="animate-fade-in-up delay-200 text-xl md:text-2xl font-bold text-stone-300 mb-6 min-h-[2rem]">
               <span className="typewriter">{displayed}</span>
             </h2>
 
@@ -146,9 +146,9 @@ export default function Hero() {
           {/* ── RIGHT: Image ── */}
           <div className="animate-fade-in-up delay-200 flex-shrink-0 flex justify-center relative">
             {/* Rotating ring */}
-            <div className="absolute inset-0 m-auto w-64 h-64 md:w-80 md:h-80 rounded-full border border-dashed border-brand-purple/20 animate-spin" style={{ animationDuration: '30s' }} />
+            <div className="absolute inset-0 m-auto w-48 h-48 md:w-64 md:h-64 rounded-full border border-dashed border-brand-purple/20 animate-spin" style={{ animationDuration: '30s' }} />
 
-            <div className="relative w-56 h-56 md:w-72 md:h-72">
+            <div className="relative w-44 h-44 md:w-56 md:h-56 lg:w-72 lg:h-72">
               {/* Glow */}
               <div className="absolute inset-0 bg-brand-purple/20 blur-[80px] rounded-full scale-110" />
 

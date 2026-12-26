@@ -138,7 +138,7 @@ export default function Skills() {
               </button>
             </div>
             <form onSubmit={handleSave} className="space-y-4">
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="flex flex-col gap-2">
                   <label className="text-xs uppercase tracking-widest text-stone-500 font-bold">Name</label>
                   <input value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} required placeholder="React"

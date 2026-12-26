@@ -106,11 +106,21 @@ export default function Messages() {
         {/* Message detail */}
         <div className="lg:col-span-3">
           {!selected ? (
-            <div className="h-64 flex items-center justify-center rounded-2xl bg-white/[0.02] border border-white/5">
+            <div className="hidden lg:flex h-64 items-center justify-center rounded-2xl bg-white/[0.02] border border-white/5">
               <p className="text-stone-600 text-sm">Select a message to read</p>
             </div>
           ) : (
             <div className="p-6 rounded-2xl bg-white/[0.03] border border-white/5">
+              {/* Mobile back button */}
+              <button
+                onClick={() => setSelected(null)}
+                className="lg:hidden flex items-center gap-2 text-stone-400 hover:text-white text-sm font-semibold mb-4 transition-colors"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="w-4 h-4">
+                  <path d="M19 12H5M12 5l-7 7 7 7"/>
+                </svg>
+                Back to messages
+              </button>
               {/* Detail header */}
               <div className="flex items-start justify-between gap-4 mb-6 pb-6 border-b border-white/5">
                 <div>
