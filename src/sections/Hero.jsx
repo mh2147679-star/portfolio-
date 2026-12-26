@@ -67,10 +67,22 @@ export default function Hero() {
 
           {/* ── LEFT: Text ── */}
           <div className="flex-1 text-left max-w-xl">
-            {/* Badge */}
-            <div className="animate-fade-in-up inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-purple/10 border border-brand-purple/20 text-brand-purple text-xs font-bold uppercase tracking-widest mb-8">
-              <span className="w-2 h-2 rounded-full bg-brand-purple animate-pulse" />
-              Available for work
+            {/* Mobile: badge + small photo side by side */}
+            <div className="flex items-center justify-between mb-6 lg:block">
+              <div className="animate-fade-in-up inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-purple/10 border border-brand-purple/20 text-brand-purple text-xs font-bold uppercase tracking-widest lg:mb-8">
+                <span className="w-2 h-2 rounded-full bg-brand-purple animate-pulse" />
+                Available for work
+              </div>
+
+              {/* Small profile photo — mobile only top-right */}
+              <div className="lg:hidden relative w-16 h-16 rounded-full border-2 border-brand-purple/50 overflow-hidden bg-stone-900 shadow-lg shadow-brand-purple/20 shrink-0">
+                <img
+                  src={profileImg}
+                  alt="Mohammed"
+                  className="w-full h-full object-cover"
+                  onError={(e) => { e.target.src = 'https://via.placeholder.com/64?text=M'; }}
+                />
+              </div>
             </div>
 
             {/* Headline */}
@@ -153,7 +165,7 @@ export default function Hero() {
               <div className="absolute inset-0 bg-brand-purple/20 blur-[80px] rounded-full scale-110" />
 
               {/* Photo */}
-              <div className="relative w-full h-full rounded-3xl border border-white/10 overflow-hidden bg-stone-900 shadow-2xl shadow-brand-purple/10">
+              <div className="relative w-full h-full rounded-full border-2 border-brand-purple/40 overflow-hidden bg-stone-900 shadow-2xl shadow-brand-purple/10">
                 <img
                   src={profileImg}
                   alt="Mohammed"
