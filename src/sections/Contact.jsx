@@ -48,12 +48,12 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="relative py-28 px-6 overflow-hidden section-bg">
+    <section id="contact" className="relative py-16 px-6 overflow-hidden section-bg">
       <div className="glow-blob w-[600px] h-[600px] bg-brand-purple bottom-[-200px] right-[-200px]" />
 
-      <div className="relative z-10 max-w-7xl mx-auto">
+      <div className="relative z-10" style={{width:'min(90%,1280px)',marginInline:'auto'}}>
         {/* Header */}
-        <div className="mb-16">
+        <div className="mb-10">
           <div className="badge-available inline-flex items-center gap-2 px-4 py-2 rounded-full text-brand-purple text-xs font-bold uppercase tracking-widest mb-6">
             <span className="w-2 h-2 rounded-full bg-brand-purple" />
             Get In Touch

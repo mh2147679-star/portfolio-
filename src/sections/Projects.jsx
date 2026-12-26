@@ -26,12 +26,12 @@ export default function Projects() {
   );
 
   return (
-    <section id="projects" className="relative py-28 px-6 overflow-hidden section-bg">
+    <section id="projects" className="relative py-16 px-6 overflow-hidden section-bg">
       <div className="glow-blob w-[500px] h-[500px] bg-brand-purple top-1/2 left-[-200px]" />
 
-      <div className="relative z-10 max-w-7xl mx-auto">
+      <div className="relative z-10" style={{width:'min(90%,1280px)',marginInline:'auto'}}>
         {/* Header */}
-        <div className="mb-16 flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div className="mb-10 flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div>
             <div className="badge-available inline-flex items-center gap-2 px-4 py-2 rounded-full text-brand-purple text-xs font-bold uppercase tracking-widest mb-6">
               <span className="w-2 h-2 rounded-full bg-brand-purple" />

@@ -27,12 +27,12 @@ export default function About() {
   }, []);
 
   return (
-    <section className="relative py-28 px-6 overflow-hidden section-bg">
+    <section className="relative py-16 px-6 overflow-hidden section-bg">
       <div className="glow-blob w-[500px] h-[500px] bg-brand-indigo top-1/2 right-[-200px]" />
 
-      <div className="relative z-10 max-w-7xl mx-auto">
+      <div className="relative z-10 max-w-7xl mx-auto" style={{width:'min(90%,1280px)',marginInline:'auto'}}>
         {/* Header */}
-        <div className="mb-16">
+        <div className="mb-10">
           <div className="badge-available inline-flex items-center gap-2 px-4 py-2 rounded-full text-brand-purple text-xs font-bold uppercase tracking-widest mb-6">
             <span className="w-2 h-2 rounded-full bg-brand-purple" />
             Technical Skills

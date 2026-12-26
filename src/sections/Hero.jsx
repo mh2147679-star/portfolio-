@@ -40,15 +40,15 @@ export default function Hero() {
   }, [displayed, deleting, roleIndex]);
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center pt-24 pb-16 px-6 overflow-hidden section-bg">
+    <section id="home" className="relative min-h-auto flex items-center pt-20 pb-16 px-6 overflow-hidden section-bg">
       <div className="glow-blob w-[600px] h-[600px] bg-brand-purple top-[-100px] left-[-200px]" />
       <div className="glow-blob w-[400px] h-[400px] bg-brand-indigo bottom-[0px] right-[-100px]" style={{animationDelay:'8s'}} />
 
-      <div className="relative z-10 max-w-6xl mx-auto w-full px-4">
-        <div className="flex flex-col lg:flex-row items-center justify-between gap-10">
+      <div className="relative z-10 w-full" style={{width:'min(90%,1280px)',marginInline:'auto'}}>
+        <div className="hero-grid grid items-center gap-[45px]" style={{gridTemplateColumns:'1.2fr 0.8fr'}}>
 
           {/* LEFT */}
-          <div className="flex-1 text-left max-w-xl w-full">
+          <div className="text-left" style={{maxWidth:'680px'}}>
 
             {/* Badge row */}
             <div className="flex items-center justify-between gap-4 mb-6 lg:mb-8">
@@ -112,9 +112,9 @@ export default function Hero() {
           </div>
 
           {/* RIGHT: Desktop circular photo */}
-          <div className="hidden lg:flex animate-fade-in-up delay-200 flex-shrink-0 justify-center relative">
-            <div className="absolute inset-0 m-auto w-56 h-56 rounded-full border border-dashed border-brand-purple/20 animate-spin" style={{animationDuration:'30s'}} />
-            <div className="relative w-48 h-48">
+          <div className="hidden lg:flex animate-fade-in-up delay-200 justify-center items-center relative">
+            <div className="absolute inset-0 m-auto w-72 h-72 rounded-full border border-dashed border-brand-purple/20 animate-spin" style={{animationDuration:'30s'}} />
+            <div className="relative" style={{width:'260px',height:'260px'}}>
               <div className="absolute inset-0 bg-brand-purple/20 blur-[80px] rounded-full scale-110" />
               <div className="relative w-full h-full rounded-full border-2 border-brand-purple/40 overflow-hidden shadow-2xl shadow-brand-purple/20">
                 <img src={profileImg} alt="Mohammed" className="w-full h-full object-cover grayscale brightness-105 hover:grayscale-0 transition-all duration-700"

@@ -11,7 +11,30 @@ html {
   --font-sans: "Plus Jakarta Sans", sans-serif;
 }
 
-/* ── Dark theme (default) ── */
+/* ── Global section spacing ── */
+section {
+  padding-top: 65px;
+  padding-bottom: 65px;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding-top: 45px;
+    padding-bottom: 45px;
+  }
+}
+
+/* ── Hero responsive grid ── */
+@media (max-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 1fr !important;
+    text-align: center;
+  }
+  .hero-grid > div:first-child {
+    max-width: 100% !important;
+  }
+}
+
 :root {
   --bg:          #080810;
   --bg-sec:      #0f0f1a;
