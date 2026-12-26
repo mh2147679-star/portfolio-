@@ -16,6 +16,57 @@ html {
   color: white;
 }
 
+/* ── Light theme ── */
+html.light {
+  background-color: #f8f8ff;
+  color: #0f0f1a;
+}
+
+html.light ::-webkit-scrollbar-track { background: #f8f8ff; }
+
+html.light body::before { opacity: 0.15; }
+
+html.light .glow-blob { opacity: 0.06; }
+
+/* Light mode text overrides */
+html.light .text-white         { color: #0f0f1a !important; }
+html.light .text-stone-300     { color: #374151 !important; }
+html.light .text-stone-400     { color: #4b5563 !important; }
+html.light .text-stone-500     { color: #6b7280 !important; }
+html.light .text-stone-600     { color: #9ca3af !important; }
+
+/* Light mode backgrounds */
+html.light .bg-\[#080810\]        { background-color: #f8f8ff !important; }
+html.light .bg-\[#0f0f1a\]        { background-color: #ffffff !important; }
+html.light .bg-stone-900          { background-color: #f1f1f8 !important; }
+html.light .bg-stone-950          { background-color: #f8f8ff !important; }
+html.light .bg-white\/\[0\.03\]   { background-color: rgba(0,0,0,0.03) !important; }
+html.light .bg-white\/\[0\.06\]   { background-color: rgba(0,0,0,0.06) !important; }
+html.light .bg-white\/5           { background-color: rgba(0,0,0,0.05) !important; }
+
+/* Light mode borders */
+html.light .border-white\/5   { border-color: rgba(0,0,0,0.08) !important; }
+html.light .border-white\/10  { border-color: rgba(0,0,0,0.12) !important; }
+html.light .border-white\/15  { border-color: rgba(0,0,0,0.15) !important; }
+
+/* Light mode navbar */
+html.light nav {
+  background-color: rgba(248,248,255,0.85) !important;
+  border-bottom-color: rgba(0,0,0,0.08) !important;
+}
+
+/* Light mode inputs */
+html.light input,
+html.light textarea,
+html.light select {
+  background-color: rgba(0,0,0,0.04) !important;
+  border-color: rgba(0,0,0,0.12) !important;
+  color: #0f0f1a !important;
+}
+
+html.light input::placeholder,
+html.light textarea::placeholder { color: #9ca3af !important; }
+
 /* ── Scrollbar ── */
 ::-webkit-scrollbar { width: 4px; }
 ::-webkit-scrollbar-track { background: #080810; }

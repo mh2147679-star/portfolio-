@@ -1,4 +1,5 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { ThemeProvider } from './context/ThemeContext';
 import AdminApp from './admin/AdminApp';
 import Navbar   from './components/Navbar';
 import Footer   from './components/Footer';
@@ -24,13 +25,15 @@ function Portfolio() {
 
 export default function App() {
   return (
-    <BrowserRouter>
-      <Routes>
-        {/* Admin routes */}
-        <Route path="/admin/*" element={<AdminApp />} />
-        {/* Portfolio */}
-        <Route path="/*" element={<Portfolio />} />
-      </Routes>
-    </BrowserRouter>
+    <ThemeProvider>
+      <BrowserRouter>
+        <Routes>
+          {/* Admin routes */}
+          <Route path="/admin/*" element={<AdminApp />} />
+          {/* Portfolio */}
+          <Route path="/*" element={<Portfolio />} />
+        </Routes>
+      </BrowserRouter>
+    </ThemeProvider>
   );
 }
