@@ -54,20 +54,20 @@ export default function About() {
             </svg>
           </div>
         ) : (
-          <div id="skills" className="scroll-mt-24 space-y-14">
+          <div id="skills" className="scroll-mt-24 space-y-8">
             {categories.map(cat => (
               <div key={cat}>
-                <div className={`inline-flex items-center gap-2 px-3 py-1 rounded-full border text-xs font-bold uppercase tracking-widest mb-6 ${categoryColors[cat]}`}>
+                <div className={`inline-flex items-center gap-2 px-3 py-1 rounded-full border text-xs font-bold uppercase tracking-widest mb-4 ${categoryColors[cat]}`}>
                   {cat}
                 </div>
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
                   {skills.filter(s => s.category === cat).map(skill => (
-                    <div key={skill.id || skill.name} className="shimmer-border card group p-6 rounded-2xl hover:-translate-y-1">
-                      <div className="flex items-center justify-between mb-4">
-                        <span className="text-3xl">{skill.icon}</span>
+                    <div key={skill.id || skill.name} className="shimmer-border card group p-5 rounded-2xl hover:-translate-y-1">
+                      <div className="flex items-center justify-between mb-3">
+                        <span className="text-2xl">{skill.icon}</span>
                         <span className="text-xs font-black t-muted tabular-nums">{skill.level}%</span>
                       </div>
-                      <h3 className="text-base font-black t-primary mb-3">{skill.name}</h3>
+                      <h3 className="text-sm font-black t-primary mb-2">{skill.name}</h3>
                       <div className="h-1.5 w-full rounded-full overflow-hidden" style={{background:'var(--border)'}}>
                         <div className={`h-full bg-gradient-to-r ${barColors[cat]} rounded-full`} style={{width:`${skill.level}%`}} />
                       </div>
@@ -80,7 +80,7 @@ export default function About() {
         )}
 
         {/* About strip */}
-        <div id="about" className="scroll-mt-24 card mt-20 p-8 md:p-12 rounded-3xl flex flex-col md:flex-row gap-8 items-start">
+        <div id="about" className="scroll-mt-24 card mt-10 p-6 md:p-10 rounded-3xl flex flex-col md:flex-row gap-8 items-start">
           <div className="flex-1">
             <h3 className="text-xl md:text-2xl font-black t-primary mb-4">About Me</h3>
             <p className="t-secondary leading-relaxed max-w-2xl text-sm">
