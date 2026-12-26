@@ -157,9 +157,9 @@ export default function Hero() {
           {/* ── RIGHT: Circular photo — desktop only ── */}
           <div className="hidden lg:flex animate-fade-in-up delay-200 flex-shrink-0 justify-center relative">
             {/* Rotating dashed ring */}
-            <div className="absolute inset-0 m-auto w-72 h-72 rounded-full border border-dashed border-brand-purple/20 animate-spin" style={{ animationDuration: '30s' }} />
+            <div className="absolute inset-0 m-auto w-56 h-56 rounded-full border border-dashed border-brand-purple/20 animate-spin" style={{ animationDuration: '30s' }} />
 
-            <div className="relative w-64 h-64">
+            <div className="relative w-48 h-48">
               {/* Glow */}
               <div className="absolute inset-0 bg-brand-purple/20 blur-[80px] rounded-full scale-110" />
 
