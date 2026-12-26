@@ -93,17 +93,17 @@ export default function Contact() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
               {[{label:'Name',name:'name',type:'text',placeholder:'John Doe'},{label:'Email',name:'email',type:'email',placeholder:'john@example.com'}].map(f => (
                 <div key={f.name} className="flex flex-col gap-2">
-                  <label className="text-xs uppercase tracking-widest t-muted font-bold">{f.label}</label>
+                  <label className="text-xs uppercase tracking-widest t-secondary font-bold">{f.label}</label>
                   <input name={f.name} type={f.type} value={form[f.name]} onChange={handleChange} required placeholder={f.placeholder} className="theme-input px-4 py-3 rounded-xl text-sm" />
                 </div>
               ))}
             </div>
             <div className="flex flex-col gap-2">
-              <label className="text-xs uppercase tracking-widest t-muted font-bold">Subject</label>
+              <label className="text-xs uppercase tracking-widest t-secondary font-bold">Subject</label>
               <input name="subject" value={form.subject} onChange={handleChange} required placeholder="Project inquiry / Collaboration" className="theme-input px-4 py-3 rounded-xl text-sm" />
             </div>
             <div className="flex flex-col gap-2">
-              <label className="text-xs uppercase tracking-widest t-muted font-bold">Message</label>
+              <label className="text-xs uppercase tracking-widest t-secondary font-bold">Message</label>
               <textarea name="message" value={form.message} onChange={handleChange} required rows={5} placeholder="Tell me about your project..." className="theme-input px-4 py-3 rounded-xl text-sm resize-none" />
             </div>
 
