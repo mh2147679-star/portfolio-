@@ -61,7 +61,7 @@ export default function Hero() {
       <div className="glow-blob w-[400px] h-[400px] bg-brand-indigo bottom-[0px] right-[-100px]" style={{ animationDelay: '8s' }} />
 
       <div className="relative z-10 max-w-6xl mx-auto w-full px-4">
-        <div className="flex flex-col lg:flex-row items-center gap-10">
+        <div className="flex flex-col lg:flex-row items-center justify-between gap-10">
 
           {/* ── LEFT: Text ── */}
           <div className="flex-1 text-left max-w-xl w-full">
