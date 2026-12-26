@@ -1,5 +1,4 @@
 import { useState, useEffect } from 'react';
-import { useTheme } from '../context/ThemeContext';
 
 const navLinks = [
   { label: 'About',    href: '#about' },
@@ -26,7 +25,6 @@ function MoonIcon() {
 }
 
 export default function Navbar() {
-  const { theme, toggle } = useTheme();
   const [scrolled,  setScrolled]  = useState(false);
   const [menuOpen,  setMenuOpen]  = useState(false);
   const [active,    setActive]    = useState('');
@@ -79,16 +77,8 @@ export default function Navbar() {
             ))}
           </div>
 
-          {/* Right side: theme toggle + hamburger */}
+          {/* Right side: hamburger */}
           <div className="flex items-center gap-2">
-            {/* Theme toggle — always visible */}
-            <button
-              onClick={toggle}
-              className="w-9 h-9 rounded-full border border-white/10 flex items-center justify-center text-stone-400 hover:text-white hover:border-brand-purple/40 hover:bg-brand-purple/10 transition-all duration-300"
-              aria-label="Toggle theme"
-            >
-              {theme === 'dark' ? <SunIcon /> : <MoonIcon />}
-            </button>
 
             {/* Hamburger — mobile only */}
             <button
