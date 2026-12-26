@@ -39,7 +39,6 @@ export default function Hero() {
   const [displayed, setDisplayed] = useState('');
   const [deleting, setDeleting] = useState(false);
 
-  // Typewriter effect
   useEffect(() => {
     const current = roles[roleIndex];
     let timeout;
@@ -58,7 +57,6 @@ export default function Hero() {
 
   return (
     <section id="home" className="relative min-h-screen flex items-center pt-24 pb-16 px-6 overflow-hidden">
-      {/* Ambient glows */}
       <div className="glow-blob w-[600px] h-[600px] bg-brand-purple top-[-100px] left-[-200px]" />
       <div className="glow-blob w-[400px] h-[400px] bg-brand-indigo bottom-[0px] right-[-100px]" style={{ animationDelay: '8s' }} />
 
@@ -66,16 +64,17 @@ export default function Hero() {
         <div className="flex flex-col lg:flex-row items-center gap-10">
 
           {/* ── LEFT: Text ── */}
-          <div className="flex-1 text-left max-w-xl">
-            {/* Mobile: badge + small photo side by side */}
-            <div className="flex items-center justify-between mb-6 lg:block">
-              <div className="animate-fade-in-up inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-purple/10 border border-brand-purple/20 text-brand-purple text-xs font-bold uppercase tracking-widest lg:mb-8">
+          <div className="flex-1 text-left max-w-xl w-full">
+
+            {/* Badge row — on mobile shows badge + circular photo side by side */}
+            <div className="flex items-center justify-between gap-4 mb-6 lg:mb-8">
+              <div className="animate-fade-in-up inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-purple/10 border border-brand-purple/20 text-brand-purple text-xs font-bold uppercase tracking-widest">
                 <span className="w-2 h-2 rounded-full bg-brand-purple animate-pulse" />
                 Available for work
               </div>
 
-              {/* Small profile photo — mobile only top-right */}
-              <div className="lg:hidden relative w-16 h-16 rounded-full border-2 border-brand-purple/50 overflow-hidden bg-stone-900 shadow-lg shadow-brand-purple/20 shrink-0">
+              {/* Circular photo — mobile only, top right */}
+              <div className="lg:hidden shrink-0 w-16 h-16 rounded-full border-2 border-brand-purple/50 overflow-hidden shadow-lg shadow-brand-purple/20">
                 <img
                   src={profileImg}
                   alt="Mohammed"
@@ -100,7 +99,7 @@ export default function Hero() {
             <p className="animate-fade-in-up delay-300 text-stone-400 text-base max-w-lg mb-10 leading-relaxed">
               I craft high-performance web experiences with{' '}
               <span className="text-white font-semibold">React</span> and{' '}
-              <span className="text-white font-semibold">modern tooling</span>. 
+              <span className="text-white font-semibold">modern tooling</span>.
               Focused on clean architecture, smooth UX, and scalable full-stack solutions.
             </p>
 
@@ -155,35 +154,33 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* ── RIGHT: Image ── */}
-          <div className="animate-fade-in-up delay-200 flex-shrink-0 flex justify-center relative">
-            {/* Rotating ring */}
-            <div className="absolute inset-0 m-auto w-48 h-48 md:w-64 md:h-64 rounded-full border border-dashed border-brand-purple/20 animate-spin" style={{ animationDuration: '30s' }} />
+          {/* ── RIGHT: Circular photo — desktop only ── */}
+          <div className="hidden lg:flex animate-fade-in-up delay-200 flex-shrink-0 justify-center relative">
+            {/* Rotating dashed ring */}
+            <div className="absolute inset-0 m-auto w-72 h-72 rounded-full border border-dashed border-brand-purple/20 animate-spin" style={{ animationDuration: '30s' }} />
 
-            <div className="relative w-44 h-44 md:w-56 md:h-56 lg:w-72 lg:h-72">
+            <div className="relative w-64 h-64">
               {/* Glow */}
               <div className="absolute inset-0 bg-brand-purple/20 blur-[80px] rounded-full scale-110" />
 
-              {/* Photo */}
-              <div className="relative w-full h-full rounded-full border-2 border-brand-purple/40 overflow-hidden bg-stone-900 shadow-2xl shadow-brand-purple/10">
+              {/* Circular photo */}
+              <div className="relative w-full h-full rounded-full border-2 border-brand-purple/40 overflow-hidden shadow-2xl shadow-brand-purple/20">
                 <img
                   src={profileImg}
                   alt="Mohammed"
                   className="w-full h-full object-cover grayscale brightness-105 hover:grayscale-0 transition-all duration-700"
                   onError={(e) => { e.target.src = 'https://via.placeholder.com/400?text=Profile'; }}
                 />
-                {/* Gradient overlay */}
-                <div className="absolute inset-0 bg-gradient-to-t from-[#080810]/60 via-transparent to-transparent pointer-events-none" />
               </div>
 
-              {/* Floating badge — React */}
-              <div className="absolute -top-4 -right-4 px-4 py-2 bg-[#0f0f1a] border border-white/10 rounded-2xl shadow-xl flex items-center gap-2 backdrop-blur-xl">
-                <span className="text-xl">⚛️</span>
+              {/* Badge — React Dev */}
+              <div className="absolute -top-3 -right-3 px-3 py-1.5 bg-[#0f0f1a] border border-white/10 rounded-xl shadow-xl flex items-center gap-2 backdrop-blur-xl">
+                <span className="text-base">⚛️</span>
                 <span className="text-xs font-bold text-white">React Dev</span>
               </div>
 
-              {/* Floating badge — Available */}
-              <div className="absolute -bottom-4 -left-4 px-4 py-2 bg-[#0f0f1a] border border-green-500/20 rounded-2xl shadow-xl flex items-center gap-2 backdrop-blur-xl">
+              {/* Badge — Open to work */}
+              <div className="absolute -bottom-3 -left-3 px-3 py-1.5 bg-[#0f0f1a] border border-green-500/20 rounded-xl shadow-xl flex items-center gap-2 backdrop-blur-xl">
                 <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
                 <span className="text-xs font-bold text-green-400">Open to work</span>
               </div>
